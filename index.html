@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Website</title>
+
+  <!-- Link CSS file -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyBusiness</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <!-- Mobile menu button -->
+      <div class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+    </nav>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-content animate">
+      <h1>Grow Your Business With Us</h1>
+      <p>We help you build your brand and reach more customers.</p>
+      <a href="#services" class="btn">Our Services</a>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <div class="about-container">
+      <img src="https://source.unsplash.com/500x400/?team,office" alt="About Us">
+      <p>
+        We are a team of professionals dedicated to providing top-notch business solutions 
+        to help you grow and succeed in today’s competitive market.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="service-container">
+      <div class="service-box animate">
+        <i class="fas fa-code fa-3x"></i>
+        <h3>Web Development</h3>
+        <p>Build modern and responsive websites for your business.</p>
+      </div>
+      <div class="service-box animate">
+        <i class="fas fa-bullhorn fa-3x"></i>
+        <h3>Digital Marketing</h3>
+        <p>Reach a larger audience with our tailored marketing strategies.</p>
+      </div>
+      <div class="service-box animate">
+        <i class="fas fa-paint-brush fa-3x"></i>
+        <h3>Branding</h3>
+        <p>Create a strong identity that stands out in the marketplace.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form class="animate">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <div class="socials">
+      <a href="#"><i class="fab fa-facebook fa-2x"></i></a>
+      <a href="#"><i class="fab fa-twitter fa-2x"></i></a>
+      <a href="#"><i class="fab fa-linkedin fa-2x"></i></a>
+      <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <p>&copy; 2025 MyBusiness. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Link JS file -->
+  <script src="script.js"></script>
+</body>
+</html>
